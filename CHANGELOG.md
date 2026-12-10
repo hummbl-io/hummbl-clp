@@ -25,6 +25,23 @@ Versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ---
 
+## [0.1.1] — 2026-12-09
+
+### Fixed
+
+- **License reconciliation (#18)** — restored PEP 639 dual-license declaration
+  (`MIT OR Apache-2.0`, matching in-tree `LICENSE-MIT`, `LICENSE-APACHE`, and
+  `NOTICE`) after commit `947bd3d1` narrowed `pyproject.toml` to MIT-only on a
+  patch bump without a changelog entry.
+- **README accuracy (#18)** — restored complete `src/hummbl_clp/` module table,
+  explicit `tools/validate_repo.py` and `.github/workflows/ci.yml` verification
+  pointers, accurate cross-platform file-locking description (`fcntl.flock` on
+  POSIX / `msvcrt.locking` on Windows vs optimistic concurrency in
+  `state_manager.py`), and documented `BUS_SIGNING_SECRET` +
+  `verify_entry_signature()` verification semantics.
+
+---
+
 ## [0.1.0] — 2026-08-23
 
 ### Added
