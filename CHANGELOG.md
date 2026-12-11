@@ -25,6 +25,25 @@ Versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ---
 
+## [0.1.2] — 2026-12-11
+
+### Fixed
+
+- **License reconciliation (#18)** — bumped version to `0.1.2` (since `0.1.1`
+  was already published on PyPI with MIT metadata), restored the dual-license
+  notice in `LICENSE` (`MIT OR Apache-2.0`, matching `LICENSE-MIT`,
+  `LICENSE-APACHE`, and `NOTICE`), and updated `pyproject.toml` to declare
+  `license = "MIT OR Apache-2.0"` with `setuptools>=77.0.3` for PEP 639
+  support. (Commit `947bd3d1` had replaced `LICENSE` with MIT-only text while
+  `pyproject.toml` had declared MIT since `0.1.0`.)
+- **README accuracy (#18)** — fixed both quickstart examples against the real
+  `LedgerEntry` / `post_entry` / `query_entries` APIs, restored complete
+  `src/hummbl_clp/` module tree including `core/__main__.py`, and documented
+  `BUS_SIGNING_SECRET`, `CLP_ALLOW_UNSIGNED=1`, `tools/validate_repo.py`, and
+  `.github/workflows/ci.yml` accurately.
+
+---
+
 ## [0.1.0] — 2026-08-23
 
 ### Added
