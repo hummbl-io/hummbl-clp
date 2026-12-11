@@ -1,10 +1,10 @@
 [build-system]
-requires = ["setuptools>=68.0", "wheel"]
+requires = ["setuptools>=77.0.3", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "hummbl-clp"
-version = "0.1.1"
+version = "0.1.2"
 description = "Cognitive Ledger Protocol -- shared memory for multi-agent coordination"
 readme = "README.md"
 license = "MIT OR Apache-2.0"
