@@ -17,7 +17,7 @@
 
 ## 2. Scope
 
-This constitution operates under the HUMMBL Repo Standard (`hummbl-io/hummbl-governance/docs/standards/HUMMBL_REPO_STANDARD.md`) and the operating-environment constitution on the host machine. This constitution may be stricter than both, never weaker.
+This constitution operates under the HUMMBL Repo Standard (`hummbl-io/hummbl-governance/docs/standards/HUMMBL_REPO_STANDARD.md`) (internal repo — fleet members only) and the operating-environment constitution on the host machine. This constitution may be stricter than both, never weaker.
 
 ## 3. Protected invariants
 
