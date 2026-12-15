@@ -13,7 +13,7 @@
 - **Class:** library
 - **Visibility:** public
 - **License:** Apache-2.0
-- **Validation:** `C:\Users\Owner\bin\python.cmd tools\validate_repo.py`
+- **Validation:** `python tools/validate_repo.py`
 
 ## 2. Scope
 

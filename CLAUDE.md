@@ -25,7 +25,7 @@ pending decoupling (see docs/architecture/ROADMAP.md).
 pip install -e ".[test]"
 
 # Validate repo baseline
-C:\Users\Owner\bin\python.cmd tools\validate_repo.py
+python tools/validate_repo.py
 
 # Run tests
 pytest -q

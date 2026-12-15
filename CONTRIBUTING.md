@@ -5,7 +5,7 @@
 Run the repository baseline validator before opening a pull request:
 
 ```powershell
-C:\Users\Owner\bin\python.cmd tools\validate_repo.py
+python tools/validate_repo.py
 ```
 
 The validator is stdlib-only. It checks required root policy files, local Markdown links, and Python source syntax under `src/`.
