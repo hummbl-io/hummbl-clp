@@ -13,7 +13,7 @@ This repository currently contains stdlib-only Python source plus extraction sca
 - no secrets in repository content;
 - stdlib-only validation tooling;
 - local validation before pull request merge;
-- Gitea CI for repository baseline checks.
+- GitHub Actions CI for repository baseline checks.
 
 ## Response
 
