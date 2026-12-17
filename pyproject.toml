@@ -11,7 +11,8 @@ license = "MIT OR Apache-2.0"
 license-files = ["LICENSE", "LICENSE-APACHE", "LICENSE-MIT", "NOTICE"]
 requires-python = ">=3.11"
 authors = [
-    {name = "HUMMBL", email = "eng@hummbl.io"},
+    {name = "Reuben Bowlby", email = "reuben@hummbl.io"},
+    {name = "HUMMBL"},
 ]
 classifiers = [
     "Development Status :: 3 - Alpha",
