@@ -22,7 +22,7 @@ pip install -e ".[test]"
 ## Local validation
 
 ```powershell
-C:\Users\Owner\bin\python.cmd tools\validate_repo.py
+python tools/validate_repo.py
 ```
 
 If tests exist and are available in environment:
